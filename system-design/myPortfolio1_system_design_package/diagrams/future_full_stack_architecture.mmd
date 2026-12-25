@@ -1,0 +1,7 @@
+flowchart TD
+    U[Visitor] --> FE[Portfolio frontend]
+    FE --> API[HTTPS REST API]
+    API --> CTRL[Spring Boot Controller]
+    CTRL --> SVC[Recommendation Service]
+    SVC --> REPO[Spring Data JPA Repository]
+    REPO --> DB[(MySQL Database)]

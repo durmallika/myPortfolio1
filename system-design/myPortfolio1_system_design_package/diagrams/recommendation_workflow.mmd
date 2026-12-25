@@ -1,0 +1,12 @@
+flowchart TD
+    A([Visitor opens portfolio]) --> B[Opens Recommendations section]
+    B --> C[Enters recommendation]
+    C --> D[Submits form]
+    D --> E[JavaScript handler runs]
+    E --> F{Input empty?}
+    F -->|Yes| G[Do not add recommendation]
+    F -->|No| H[Create recommendation DOM element]
+    H --> I[Append element to page]
+    I --> J[Clear input]
+    J --> K[Show confirmation popup]
+    K --> L[Visitor dismisses popup]
