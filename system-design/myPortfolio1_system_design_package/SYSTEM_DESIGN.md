@@ -7,7 +7,8 @@
 **Current architecture:** Static, client-side web application  
 **Primary purpose:** Present a developer's profile, skills, projects, and recommendations to visitors.
 
-The documented implementation is a browser-based frontend. The website's structure and content are supplied by HTML, its appearance by CSS, and interactive behavior by JavaScript.
+The documented implementation is a browser-based frontend. 
+The website's structure and content are supplied by HTML, its appearance by CSS, and interactive behavior by JavaScript.
 
 ## 2. Goals and Scope
 
@@ -80,7 +81,8 @@ The client-side recommendation flow is handled by JavaScript. Based on the descr
 - Clears the input field.
 - Shows a confirmation popup.
 
-**Persistence limitation:** A recommendation inserted only into the DOM is not saved to a server or database. It will generally disappear when the page is reloaded.
+**Persistence limitation:** A recommendation inserted only into the DOM is not saved to a server or database.
+It will generally disappear when the page is reloaded.
 
 ## 6. Recommendation Submission Workflow
 
@@ -152,7 +154,8 @@ flowchart TD
     HOST --> BROWSER[Visitor browser]
 ```
 
-The browser downloads the static HTML, CSS, JavaScript, and image assets. JavaScript interactions execute in the visitor's browser.
+The browser downloads the static HTML, CSS, JavaScript, and image assets. 
+JavaScript interactions execute in the visitor's browser.
 
 ## 11. Non-Functional Considerations
 
@@ -229,4 +232,7 @@ The backend should validate length and content, store submissions safely, and co
 
 ## 15. Interview Summary
 
-The project is a static, client-side personal portfolio built with HTML, CSS, and JavaScript. HTML defines the page content, CSS handles presentation, and JavaScript implements interactive behavior such as adding a recommendation to the DOM and displaying a confirmation popup. The current version has no backend or database, so newly submitted recommendations are temporary. A logical next step would be to add a Spring Boot REST API and MySQL persistence if durable, shared recommendations are needed.
+The project is a static, client-side personal portfolio built with HTML, CSS, and JavaScript. 
+HTML defines the page content, CSS handles presentation, and JavaScript implements interactive behavior such as adding a recommendation to the DOM and displaying a confirmation popup. 
+The current version has no backend or database, so newly submitted recommendations are temporary. 
+A logical next step would be to add a Spring Boot REST API and MySQL persistence if durable, shared recommendations are needed.
